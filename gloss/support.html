@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gloss Support</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      color: #241F18;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      background: #EFE8D8;
+    }
+    .container {
+      position: relative;
+      background: #F6F0E3;
+      padding: 36px;
+      border-radius: 12px;
+      border: 1px solid rgba(36, 31, 24, 0.12);
+      box-shadow: 0 2px 14px rgba(36, 31, 24, 0.06);
+    }
+    .language-switch { position: absolute; top: 24px; right: 24px; }
+    .language-switch button {
+      border: 1px solid rgba(36, 31, 24, 0.18);
+      background: #EFE8D8;
+      color: #A44322;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .language-switch button:hover { background: #E7DEC9; border-color: #A44322; }
+    h1 { font-size: 28px; margin-bottom: 10px; padding-right: 68px; color: #241F18; }
+    h2 { font-size: 19px; margin-top: 28px; color: #241F18; border-bottom: 1px solid rgba(36, 31, 24, 0.12); padding-bottom: 8px; }
+    p { margin: 12px 0; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    a { color: #A44322; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .muted { color: #746755; font-size: 14px; }
+    .footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid rgba(36, 31, 24, 0.12); color: #746755; font-size: 14px; }
+    .hidden { display: none; }
+    @media (max-width: 600px) {
+      body { padding: 20px 12px; }
+      .container { padding: 24px 18px; }
+      .language-switch { top: 18px; right: 18px; }
+      h1 { font-size: 24px; padding-right: 54px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="language-switch">
+      <button id="languageButton" type="button" onclick="toggleLanguage()">中文</button>
+    </div>
+
+    <!-- English (Default) -->
+    <div id="enContent">
+      <h1>Gloss Support</h1>
+      <p>
+        Thank you for reading with <strong>Gloss - Inline EPUB Reader</strong>. If you have questions, feedback, or need help with a book or backup file, feel free to reach out below.
+      </p>
+
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:alwin@wisehai.com">alwin@wisehai.com</a></p>
+
+      <h2>Frequently Asked Questions</h2>
+      <ul>
+        <li>
+          <strong>How do I import my own EPUB books?</strong><br />
+          Tap the <strong>+</strong> button in the Library to select any DRM-free <code>.epub</code> file from Files or iCloud Drive, or share an <code>.epub</code> file directly to Gloss from another app.
+        </li>
+        <li>
+          <strong>How do inline glosses work?</strong><br />
+          Gloss displays concise, contextual definitions quietly above unfamiliar English words right inside the page. Tap any glossed word to see the sentence it appeared in, hear pronunciation, choose an alternate sense, save it to your Vocabulary notebook, or mark it as known.
+        </li>
+        <li>
+          <strong>How do I adjust reading appearance or gloss density?</strong><br />
+          Tap the center of any page to reveal the toolbar, then choose <strong>Appearance</strong>. You can switch between Cotton, Vellum, and Obsidian paper stocks, toggle inline glosses, adjust density (1–5), change gloss/type size, and switch between Pages and Scroll modes.
+        </li>
+        <li>
+          <strong>How do I back up or move my library?</strong><br />
+          Tap the <strong>•••</strong> button in the Library and choose <strong>Export backup</strong> or <strong>Restore backup</strong> to save or restore your books, reading progress, bookmarks, and saved vocabulary as a single <code>.zip</code> archive.
+        </li>
+        <li>
+          <strong>Where does the Vocabulary notebook jump back to?</strong><br />
+          Open <strong>Vocab</strong> from the Library, then tap any saved word's example sentence to jump directly back to that exact page in the book.
+        </li>
+      </ul>
+
+      <h2>Credits &amp; Open-Source Licenses</h2>
+      <ul>
+        <li><strong>Bundled Sample Book:</strong> <em>Meditations</em> by Marcus Aurelius, sourced from Standard Ebooks (Public Domain / CC0).</li>
+        <li><strong>Typography:</strong> Newsreader and Plus Jakarta Sans, licensed under the SIL Open Font License 1.1.</li>
+        <li><strong>Offline Lexicon:</strong> Built with WordNet-derived definitions and curated phrase glosses.</li>
+      </ul>
+
+      <h2>Privacy Policy</h2>
+      <p><a href="https://www.wisehai.com/gloss/privacy.html">https://www.wisehai.com/gloss/privacy.html</a></p>
+
+      <h2>App Information</h2>
+      <p>App Name: Gloss - Inline EPUB Reader</p>
+      <p>Platform: iOS 17.0 or later (iPhone)</p>
+
+      <div class="footer">
+        <p>© 2026 Wisehai. All rights reserved.</p>
+        <p class="muted">Last updated: December 27, 2026</p>
+      </div>
+    </div>
+
+    <!-- 中文内容 -->
+    <div id="zhContent" class="hidden">
+      <h1>Gloss 技术支持</h1>
+      <p>
+        感谢使用 <strong>Gloss - Inline EPUB Reader</strong>（离线英文行间释义阅读器）。如遇使用问题、书籍导入异常或有改进建议，欢迎通过以下方式联系。
+      </p>
+
+      <h2>联系方式</h2>
+      <p>邮箱：<a href="mailto:alwin@wisehai.com">alwin@wisehai.com</a></p>
+
+      <h2>常见问题</h2>
+      <ul>
+        <li>
+          <strong>如何导入自己的 EPUB 书籍？</strong><br />
+          点击书架右上角 <strong>+</strong> 号，从「文件」或 iCloud 云盘选择无 DRM 的 <code>.epub</code> 电子书，也可以在其他应用中通过「分享 → Gloss」直接打开导入。
+        </li>
+        <li>
+          <strong>行间释义如何使用？</strong><br />
+          阅读时陌生英文词上方会显示简洁的上下文释义。点击任意词即可查看原句、朗读发音、切换词义、加入生词本或标记为「已掌握（I know this word）」。
+        </li>
+        <li>
+          <strong>如何调整纸张配色、字号与释义密度？</strong><br />
+          轻点阅读页中央呼出工具栏，选择 <strong>Appearance</strong>，可切换 Cotton / Vellum / Obsidian 三种纸张配色、开关行间释义、调整 1–5 级密度、正文字号以及翻页/滚动模式。
+        </li>
+        <li>
+          <strong>如何备份或跨设备迁移书库？</strong><br />
+          点击书架右上角 <strong>•••</strong> 菜单，使用 <strong>Export backup</strong> 导出包含书籍、阅读进度、书签、释义提示和生词本的单个 <code>.zip</code> 压缩包，或通过 <strong>Restore backup</strong> 恢复。
+        </li>
+        <li>
+          <strong>如何从生词本跳回原文？</strong><br />
+          打开书架右上角 <strong>Vocab</strong>，轻点任意生词下方的例句即可直接定位到对应书籍的原文页。
+        </li>
+      </ul>
+
+      <h2>致谢与开源许可</h2>
+      <ul>
+        <li><strong>内置示例书籍：</strong>马可·奥勒留《沉思录》（<em>Meditations</em>），来自 Standard Ebooks（公版 / CC0）。</li>
+        <li><strong>字体：</strong>Newsreader 与 Plus Jakarta Sans（SIL Open Font License 1.1）。</li>
+        <li><strong>离线词典：</strong>基于 WordNet 衍生释义与短语释义构建。</li>
+      </ul>
+
+      <h2>隐私政策</h2>
+      <p><a href="https://www.wisehai.com/gloss/privacy.html">https://www.wisehai.com/gloss/privacy.html</a></p>
+
+      <h2>应用信息</h2>
+      <p>应用名称：Gloss - Inline EPUB Reader</p>
+      <p>支持平台：iOS 17.0 及以上（iPhone）</p>
+
+      <div class="footer">
+        <p>© 2026 Wisehai. All rights reserved.</p>
+        <p class="muted">最后更新：2026年12月27日</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let currentLanguage = "en";
+    function toggleLanguage() {
+      const en = document.getElementById("enContent");
+      const zh = document.getElementById("zhContent");
+      const btn = document.getElementById("languageButton");
+      if (currentLanguage === "en") {
+        en.classList.add("hidden"); zh.classList.remove("hidden");
+        btn.textContent = "EN"; document.documentElement.lang = "zh-CN";
+        document.title = "Gloss 技术支持"; currentLanguage = "zh";
+      } else {
+        zh.classList.add("hidden"); en.classList.remove("hidden");
+        btn.textContent = "中文"; document.documentElement.lang = "en";
+        document.title = "Gloss Support"; currentLanguage = "en";
+      }
+    }
+  </script>
+</body>
+</html>
