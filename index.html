@@ -434,6 +434,34 @@
     color: var(--paper);
   }
 
+  /* -------- pricing -------- */
+
+  .pricing-amount {
+    font-family: var(--font-display);
+    font-size: 1.9rem;
+    font-weight: 500;
+    color: var(--ink);
+    margin: 10px 0 0;
+    line-height: 1.1;
+  }
+
+  .pricing-list {
+    margin: 12px 0 0;
+    padding-left: 18px;
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+    flex: 1;
+  }
+
+  .pricing-list li { margin: 5px 0; }
+
+  .pricing-note {
+    margin: 18px 0 0;
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+    line-height: 1.6;
+  }
+
   /* -------- footer -------- */
 
   footer {
@@ -448,8 +476,8 @@
     font-size: 0.88rem;
   }
 
-  footer .links a { color: var(--ink-soft); margin-left: 20px; }
-  footer .links a:first-child { margin-left: 0; }
+  footer .links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+  footer .links a { color: var(--ink-soft); }
   footer .links a:hover { color: var(--brass); }
 
   @media (max-width: 560px) {
@@ -522,6 +550,43 @@
     </div>
   </section>
 
+  <section class="pricing" id="pricing">
+    <div class="section-label" data-i18n="pricing.label">定价与授权</div>
+    <h2 data-i18n="pricing.title">悟碟 WisePan 定价</h2>
+    <div class="app-hub-grid">
+      <div class="app-hub-card">
+        <div class="app-hub-top">
+          <h3 class="app-hub-name" data-i18n="pricing.free.name">免费版</h3>
+          <span class="project-badge" data-i18n="pricing.free.badge">Free</span>
+        </div>
+        <div class="pricing-amount">$0</div>
+        <ul class="pricing-list">
+          <li data-i18n="pricing.free.f1">基础手碟敲击与节拍器</li>
+          <li data-i18n="pricing.free.f2">内置免费曲目练习</li>
+          <li data-i18n="pricing.free.f3">云端曲库前 15 秒试听</li>
+        </ul>
+      </div>
+
+      <div class="app-hub-card primary">
+        <div class="app-hub-top">
+          <h3 class="app-hub-name" data-i18n="pricing.pro.name">悟碟 Pro（安卓永久版）</h3>
+          <span class="project-badge" data-i18n="pricing.pro.badge">一次买断</span>
+        </div>
+        <div class="pricing-amount">$9.99 <span style="font-size: 0.9rem; color: var(--ink-soft); font-family: var(--font-body);">USD</span></div>
+        <ul class="pricing-list">
+          <li data-i18n="pricing.pro.f1">解锁完整曲库与云端曲谱同步</li>
+          <li data-i18n="pricing.pro.f2">解锁麦克风实时跟弹</li>
+          <li data-i18n="pricing.pro.f3">最多绑定 2 台安卓设备，支持离线验证</li>
+        </ul>
+        <div class="app-hub-actions">
+          <a class="btn-primary" href="https://apps.wisehai.com/" target="_blank" rel="noopener nofollow" data-i18n="pricing.pro.cta">下载安卓版 →</a>
+          <a class="app-hub-sublink" href="/refund.html" data-i18n="pricing.pro.refund">14 天退款政策 →</a>
+        </div>
+      </div>
+    </div>
+    <p class="pricing-note" data-i18n="pricing.note">Android Pro 授权为一次性买断（无自动续费），由 Creem 安全处理支付并自动签发激活码；iOS / Mac 版本可在 Apple App Store 单独获取。</p>
+  </section>
+
   <section class="projects">
     <div class="section-label" data-i18n="projects.label">网页与开源项目</div>
     <h2 data-i18n="projects.title">浏览器工具与小项目</h2>
@@ -589,6 +654,10 @@
   <footer>
     <div>www.wisehai.com</div>
     <div class="links">
+      <a href="/terms.html" data-i18n="footer.terms">服务条款</a>
+      <a href="/refund.html" data-i18n="footer.refund">退款政策</a>
+      <a href="/privacy.html" data-i18n="footer.privacy">隐私政策</a>
+      <a href="mailto:support@wisehai.com">support@wisehai.com</a>
       <a href="https://github.com/wisehai" target="_blank" rel="noopener">GitHub</a>
     </div>
   </footer>
@@ -612,6 +681,24 @@
       "apps.android.name": "安卓应用台",
       "apps.android.desc": "自研安卓应用分发页：精选应用可直接下载，其余支持在应用内点「想要」催更或凭激活码解锁。",
       "apps.android.cta": "前往应用台 →",
+      "pricing.label": "定价与授权",
+      "pricing.title": "悟碟 WisePan 定价",
+      "pricing.free.name": "免费版",
+      "pricing.free.badge": "Free",
+      "pricing.free.f1": "基础手碟敲击与节拍器",
+      "pricing.free.f2": "内置免费曲目练习",
+      "pricing.free.f3": "云端曲库前 15 秒试听",
+      "pricing.pro.name": "悟碟 Pro（安卓永久版）",
+      "pricing.pro.badge": "一次买断",
+      "pricing.pro.f1": "解锁完整曲库与云端曲谱同步",
+      "pricing.pro.f2": "解锁麦克风实时跟弹",
+      "pricing.pro.f3": "最多绑定 2 台安卓设备，支持离线验证",
+      "pricing.pro.cta": "下载安卓版 →",
+      "pricing.pro.refund": "14 天退款政策 →",
+      "pricing.note": "Android Pro 授权为一次性买断（无自动续费），由 Creem 安全处理支付并自动签发激活码；iOS / Mac 版本可在 Apple App Store 单独获取。",
+      "footer.terms": "服务条款",
+      "footer.refund": "退款政策",
+      "footer.privacy": "隐私政策",
       "projects.label": "网页与开源项目",
       "projects.title": "浏览器工具与小项目",
       "projects.handpan.name": "悟碟 · 网页体验版",
@@ -648,6 +735,24 @@
       "apps.android.name": "Android AppBox",
       "apps.android.desc": "Distribution hub for my Android apps: featured apps install directly; others can be upvoted in-app or unlocked with an activation code.",
       "apps.android.cta": "Open AppBox →",
+      "pricing.label": "Pricing & Licensing",
+      "pricing.title": "WisePan Pricing",
+      "pricing.free.name": "WisePan Free",
+      "pricing.free.badge": "Free",
+      "pricing.free.f1": "Handpan pad playback & metronome",
+      "pricing.free.f2": "Built-in starter songs",
+      "pricing.free.f3": "15-second cloud catalog previews",
+      "pricing.pro.name": "WisePan Pro (Android)",
+      "pricing.pro.badge": "One-time",
+      "pricing.pro.f1": "Full song library & cloud song sync",
+      "pricing.pro.f2": "Microphone real-time score-following",
+      "pricing.pro.f3": "Up to 2 Android devices · offline verification",
+      "pricing.pro.cta": "Download Android →",
+      "pricing.pro.refund": "14-day refund policy →",
+      "pricing.note": "Android Pro is a one-time lifetime license (no auto-renewal), billed securely by Creem with automatic activation code delivery. iOS and Mac versions are available separately on the Apple App Store.",
+      "footer.terms": "Terms",
+      "footer.refund": "Refund Policy",
+      "footer.privacy": "Privacy",
       "projects.label": "Web & Open Source",
       "projects.title": "Browser tools and small projects",
       "projects.handpan.name": "WisePan · Web Preview",
@@ -729,7 +834,10 @@
   }
 
   const savedLanguage = getSavedLanguage();
-  setLanguage(savedLanguage === "en" ? "en" : "zh");
+  const initialLanguage = (savedLanguage === "en" || savedLanguage === "zh")
+    ? savedLanguage
+    : ((navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en");
+  setLanguage(initialLanguage);
 
   const THEME_KEY = "wisehai-theme";
   const themeButtons = document.querySelectorAll("[data-theme-choice]");

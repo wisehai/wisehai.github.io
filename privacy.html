@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy · wisehai</title>
+<meta name="description" content="Privacy Policy for wisehai.com, licensing services, and WiseHai apps.">
+<meta name="theme-color" content="#FBF9F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #FBF9F5;
+    --ink: #2B241C;
+    --ink-soft: #6B6255;
+    --line: #E5DED2;
+    --brass: #9C6B2E;
+    --brass-soft: #C79A55;
+    --switch-bg: rgba(251, 249, 245, 0.88);
+    --switch-shadow: rgba(43, 36, 28, 0.08);
+    --font-display: 'Newsreader', serif;
+    --font-body: 'Inter', sans-serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #111110;
+      --ink: #F0EEE9;
+      --ink-soft: #9C9992;
+      --line: #302E2A;
+      --brass: #D2A45F;
+      --brass-soft: #9E7945;
+      --switch-bg: rgba(24, 23, 21, 0.88);
+      --switch-shadow: rgba(0, 0, 0, 0.42);
+    }
+  }
+
+  :root[data-theme="light"] {
+    --paper: #FBF9F5;
+    --ink: #2B241C;
+    --ink-soft: #6B6255;
+    --line: #E5DED2;
+    --brass: #9C6B2E;
+    --brass-soft: #C79A55;
+    --switch-bg: rgba(251, 249, 245, 0.88);
+    --switch-shadow: rgba(43, 36, 28, 0.08);
+  }
+
+  :root[data-theme="dark"] {
+    --paper: #111110;
+    --ink: #F0EEE9;
+    --ink-soft: #9C9992;
+    --line: #302E2A;
+    --brass: #D2A45F;
+    --brass-soft: #9E7945;
+    --switch-bg: rgba(24, 23, 21, 0.88);
+    --switch-shadow: rgba(0, 0, 0, 0.42);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-body);
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  a { color: var(--brass); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
+
+  .wrap { max-width: 640px; margin: 0 auto; padding: 0 24px; }
+
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-top: 28px;
+  }
+
+  .back-link {
+    font-size: 0.88rem;
+    color: var(--ink-soft);
+    text-decoration: none;
+  }
+  .back-link:hover { color: var(--brass); }
+
+  .controls { display: flex; align-items: center; gap: 10px; }
+
+  .theme-switch {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--switch-bg);
+    box-shadow: 0 8px 24px var(--switch-shadow);
+  }
+  .theme-switch button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink-soft);
+    cursor: pointer;
+    padding: 0;
+  }
+  .theme-switch button svg { width: 15px; height: 15px; }
+  .theme-switch button[aria-pressed="true"] { background: var(--brass); color: var(--paper); }
+
+  .lang-toggle {
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--switch-bg);
+    box-shadow: 0 8px 24px var(--switch-shadow);
+    color: var(--ink-soft);
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.78rem;
+    font-weight: 500;
+    line-height: 1;
+    min-width: 44px;
+    padding: 9px 13px;
+  }
+  .lang-toggle:hover { color: var(--brass); }
+
+  article.doc { padding: 44px 0 56px; }
+  .eyebrow {
+    font-size: 0.78rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--brass);
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: clamp(1.9rem, 5vw, 2.5rem);
+    line-height: 1.2;
+    margin: 0 0 10px;
+  }
+  .updated { font-size: 0.88rem; color: var(--ink-soft); margin: 0 0 32px; }
+  h2 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: 1.32rem;
+    margin: 34px 0 12px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+  }
+  p { margin: 0 0 14px; font-size: 0.96rem; }
+  ul { margin: 8px 0 16px; padding-left: 20px; font-size: 0.95rem; }
+  li { margin: 6px 0; }
+
+  html[lang="en"] [data-lang-block="zh"] { display: none; }
+  html[lang="zh-CN"] [data-lang-block="en"] { display: none; }
+
+  footer {
+    padding: 36px 0 64px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+    color: var(--ink-soft);
+    font-size: 0.86rem;
+  }
+  footer .links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+  footer .links a { color: var(--ink-soft); }
+  footer .links a:hover { color: var(--brass); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top-bar">
+    <a class="back-link" href="/" data-back>← wisehai.com</a>
+    <div class="controls">
+      <div class="theme-switch" role="group" aria-label="Theme">
+        <button type="button" data-theme-choice="auto" aria-pressed="true" title="System" aria-label="Follow system theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"></rect><path d="M8 21h8M12 18v3"></path></svg>
+        </button>
+        <button type="button" data-theme-choice="light" aria-pressed="false" title="Light" aria-label="Light mode">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+        </button>
+        <button type="button" data-theme-choice="dark" aria-pressed="false" title="Dark" aria-label="Dark mode">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+      </div>
+      <button type="button" id="lang-toggle" class="lang-toggle" aria-label="切换到中文">中文</button>
+    </div>
+  </div>
+
+  <article class="doc" data-lang-block="en">
+    <div class="eyebrow">WiseHai · Legal</div>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: January 2, 2027</p>
+
+    <p>This Privacy Policy explains how <strong>WiseHai</strong> (<a href="https://www.wisehai.com/">www.wisehai.com</a>) handles information on our website and licensing server.</p>
+
+    <h2>1. Website</h2>
+    <p><code>www.wisehai.com</code> is a static website. It does not require user accounts, does not show advertisements, and does not embed third-party behavioral tracking or analytics scripts. Theme and language preferences are stored only in your browser’s local storage.</p>
+
+    <h2>2. Payments &amp; Licensing Data</h2>
+    <ul>
+      <li><strong>Payment processing:</strong> Direct Android license payments are handled by our Merchant of Record, <strong>Creem</strong>. Card numbers, Alipay credentials, and billing details are processed strictly by Creem and are never collected or stored on WiseHai servers.</li>
+      <li><strong>License activation records:</strong> Our license server (<code>license.wisehai.com</code>) stores only the minimum information required to issue and enforce licenses: order reference IDs, optional receipt email (for customer support), license status, and an irreversible anonymized device hash (<code>SHA-256 deviceHash</code>) used solely to enforce the 2-device activation limit and handle device resets.</li>
+      <li>We do not sell, rent, or trade personal information.</li>
+    </ul>
+
+    <h2>3. App-Specific Privacy Policies</h2>
+    <p>Individual apps have dedicated privacy policies describing on-device permissions (such as local microphone processing for WisePan score-following):</p>
+    <ul>
+      <li><a href="https://www.wisehai.com/handpan-project/privacy.html">WisePan Privacy Policy</a></li>
+      <li><a href="/unfold/privacy.html">Unfold Privacy Policy</a></li>
+      <li><a href="/gloss/privacy.html">Gloss Privacy Policy</a></li>
+      <li><a href="/apexridge2/privacy.html">Apex Ridge II Privacy Policy</a></li>
+    </ul>
+
+    <h2>4. Data Deletion &amp; Contact</h2>
+    <p>You may request device unbinding or deletion of your order email record at any time by emailing <a href="mailto:support@wisehai.com">support@wisehai.com</a>.</p>
+  </article>
+
+  <article class="doc" data-lang-block="zh">
+    <div class="eyebrow">WiseHai · 法律条款</div>
+    <h1>隐私政策（Privacy Policy）</h1>
+    <p class="updated">最后更新：2027 年 1 月 2 日</p>
+
+    <p>本隐私政策说明 <strong>WiseHai</strong>（<a href="https://www.wisehai.com/">www.wisehai.com</a>）如何处理网站及授权服务相关的数据。</p>
+
+    <h2>1. 官方网站</h2>
+    <p><code>www.wisehai.com</code> 为纯静态站点，不提供用户注册、不投放广告、也不接入第三方行为追踪或统计脚本。主题与语言偏好仅保存在你浏览器的本地存储（localStorage）中。</p>
+
+    <h2>2. 支付与授权数据</h2>
+    <ul>
+      <li><strong>支付信息：</strong>官网直售的 Android 授权订单由 Merchant of Record（<strong>Creem</strong>）处理。银行卡号、支付宝信息及账单资料仅由 Creem 接收与处理，WiseHai 服务器不会采集或保存任何支付凭证。</li>
+      <li><strong>授权记录：</strong>授权服务器（<code>license.wisehai.com</code>）仅存储发码与防滥用所需的最小数据：订单关联编号、可选的收据邮箱（仅用于售后核查）、激活码状态，以及不可逆的匿名设备哈希（<code>SHA-256 deviceHash</code>），用于控制 2 台设备绑定上限与换机解绑。</li>
+      <li>我们绝不出售、出租或交换任何个人信息。</li>
+    </ul>
+
+    <h2>3. 分应用隐私政策</h2>
+    <p>各款具体应用的本地权限说明（例如悟碟本地麦克风跟弹音频处理）请查阅对应独立隐私政策：</p>
+    <ul>
+      <li><a href="https://www.wisehai.com/handpan-project/privacy.html">WisePan（悟碟）隐私政策</a></li>
+      <li><a href="/unfold/privacy.html">Unfold（正脊）隐私政策</a></li>
+      <li><a href="/gloss/privacy.html">Gloss 隐私政策</a></li>
+      <li><a href="/apexridge2/privacy.html">Apex Ridge II 隐私政策</a></li>
+    </ul>
+
+    <h2>4. 数据删除与联系</h2>
+    <p>如需申请解绑设备或删除与订单关联的邮箱记录，请发送邮件至 <a href="mailto:support@wisehai.com">support@wisehai.com</a>。</p>
+  </article>
+
+  <footer>
+    <div>www.wisehai.com</div>
+    <div class="links">
+      <a href="/terms.html" data-foot="terms">Terms</a>
+      <a href="/refund.html" data-foot="refund">Refund Policy</a>
+      <a href="/privacy.html" data-foot="privacy">Privacy</a>
+      <a href="mailto:support@wisehai.com">support@wisehai.com</a>
+      <a href="https://github.com/wisehai" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </footer>
+</div>
+
+<script>
+  const LABELS = {
+    en: { title: "Privacy Policy · wisehai", toggle: "中文", toggleAria: "切换到中文", back: "← wisehai.com", terms: "Terms", refund: "Refund Policy", privacy: "Privacy" },
+    zh: { title: "隐私政策 · wisehai", toggle: "EN", toggleAria: "Switch to English", back: "← 返回主页", terms: "服务条款", refund: "退款政策", privacy: "隐私政策" }
+  };
+
+  function detectLang() {
+    try {
+      const saved = localStorage.getItem("wisehai-language");
+      if (saved === "zh" || saved === "en") return saved;
+    } catch {}
+    return (navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en";
+  }
+
+  function applyLang(lang) {
+    const t = LABELS[lang] || LABELS.en;
+    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+    document.title = t.title;
+    const toggle = document.getElementById("lang-toggle");
+    if (toggle) {
+      toggle.textContent = t.toggle;
+      toggle.setAttribute("aria-label", t.toggleAria);
+    }
+    const back = document.querySelector("[data-back]");
+    if (back) back.textContent = t.back;
+    document.querySelectorAll("[data-foot]").forEach((el) => {
+      const k = el.dataset.foot;
+      if (t[k]) el.textContent = t[k];
+    });
+    try { localStorage.setItem("wisehai-language", lang); } catch {}
+  }
+
+  document.getElementById("lang-toggle").addEventListener("click", () => {
+    const current = document.documentElement.lang === "zh-CN" ? "zh" : "en";
+    applyLang(current === "zh" ? "en" : "zh");
+  });
+  applyLang(detectLang());
+
+  const THEME_KEY = "wisehai-theme";
+  const themeButtons = document.querySelectorAll("[data-theme-choice]");
+  function getSavedTheme() { try { return localStorage.getItem(THEME_KEY); } catch { return null; } }
+  function applyTheme(theme) {
+    if (theme === "light" || theme === "dark") document.documentElement.setAttribute("data-theme", theme);
+    else document.documentElement.removeAttribute("data-theme");
+    themeButtons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.themeChoice === theme)));
+    try { localStorage.setItem(THEME_KEY, theme); } catch {}
+  }
+  themeButtons.forEach((b) => b.addEventListener("click", () => applyTheme(b.dataset.themeChoice)));
+  applyTheme(getSavedTheme() || "auto");
+</script>
+</body>
+</html>
