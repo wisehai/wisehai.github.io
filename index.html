@@ -544,7 +544,7 @@
         </div>
         <p class="app-hub-desc" data-i18n="apps.android.desc">自研安卓应用分发页：精选应用可直接下载，其余支持在应用内点「想要」催更或凭激活码解锁。</p>
         <div class="app-hub-actions">
-          <a class="btn-secondary" href="https://apps.wisehai.com/" target="_blank" rel="noopener nofollow" data-i18n="apps.android.cta">前往应用台 →</a>
+          <a class="btn-secondary" id="android-hub-link" href="https://apps.wisehai.com/" target="_blank" rel="noopener nofollow" data-i18n="apps.android.cta">前往应用台 →</a>
         </div>
       </div>
     </div>
@@ -579,7 +579,7 @@
           <li data-i18n="pricing.pro.f3">最多绑定 2 台安卓设备，支持离线验证</li>
         </ul>
         <div class="app-hub-actions">
-          <a class="btn-primary" href="https://apps.wisehai.com/" target="_blank" rel="noopener nofollow" data-i18n="pricing.pro.cta">下载安卓版 →</a>
+          <a class="btn-primary" id="wisepan-android-link" href="https://apps.wisehai.com/" target="_blank" rel="noopener nofollow" data-i18n="pricing.pro.cta">下载安卓版 →</a>
           <a class="app-hub-sublink" href="/refund.html" data-i18n="pricing.pro.refund">14 天退款政策 →</a>
         </div>
       </div>
@@ -780,6 +780,8 @@
   const descriptionMeta = document.querySelector('meta[name="description"]');
   const appleStoreLink = document.getElementById("apple-store-link");
   const appleOverseasLink = document.getElementById("apple-overseas-link");
+  const androidHubLink = document.getElementById("android-hub-link");
+  const wisepanAndroidLink = document.getElementById("wisepan-android-link");
 
   function getSavedLanguage() {
     try {
@@ -813,6 +815,16 @@
       appleStoreLink.href = language === "en"
         ? "https://apps.apple.com/us/developer/id6787810168"
         : "https://apps.apple.com/cn/developer/id6787810168";
+    }
+    if (androidHubLink) {
+      androidHubLink.href = language === "en"
+        ? "https://apps.wisehai.com/?lang=en"
+        : "https://apps.wisehai.com/?lang=zh";
+    }
+    if (wisepanAndroidLink) {
+      wisepanAndroidLink.href = language === "en"
+        ? "https://apps.wisehai.com/?lang=en#app-com.handpan.player"
+        : "https://apps.wisehai.com/?lang=zh#app-com.handpan.player";
     }
     if (appleOverseasLink) {
       appleOverseasLink.hidden = language === "en";
