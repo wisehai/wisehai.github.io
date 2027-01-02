@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing &amp; Licensing · wisehai</title>
+<meta name="description" content="Current reference pricing and licensing for WiseHai apps, including WisePan Pro.">
+<meta name="theme-color" content="#FBF9F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #FBF9F5;
+    --ink: #2B241C;
+    --ink-soft: #6B6255;
+    --line: #E5DED2;
+    --brass: #9C6B2E;
+    --brass-soft: #C79A55;
+    --switch-bg: rgba(251, 249, 245, 0.88);
+    --switch-shadow: rgba(43, 36, 28, 0.08);
+    --featured-bg: rgba(156, 107, 46, 0.05);
+    --brass-ring: rgba(156, 107, 46, 0.18);
+    --note-bg: rgba(156, 107, 46, 0.05);
+    --font-display: 'Newsreader', serif;
+    --font-body: 'Inter', sans-serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #111110;
+      --ink: #F0EEE9;
+      --ink-soft: #9C9992;
+      --line: #302E2A;
+      --brass: #D2A45F;
+      --brass-soft: #9E7945;
+      --switch-bg: rgba(24, 23, 21, 0.88);
+      --switch-shadow: rgba(0, 0, 0, 0.42);
+      --featured-bg: rgba(210, 164, 95, 0.055);
+      --brass-ring: rgba(210, 164, 95, 0.20);
+      --note-bg: rgba(210, 164, 95, 0.06);
+    }
+  }
+
+  :root[data-theme="light"] {
+    --paper: #FBF9F5;
+    --ink: #2B241C;
+    --ink-soft: #6B6255;
+    --line: #E5DED2;
+    --brass: #9C6B2E;
+    --brass-soft: #C79A55;
+    --switch-bg: rgba(251, 249, 245, 0.88);
+    --switch-shadow: rgba(43, 36, 28, 0.08);
+    --featured-bg: rgba(156, 107, 46, 0.05);
+    --brass-ring: rgba(156, 107, 46, 0.18);
+    --note-bg: rgba(156, 107, 46, 0.05);
+  }
+
+  :root[data-theme="dark"] {
+    --paper: #111110;
+    --ink: #F0EEE9;
+    --ink-soft: #9C9992;
+    --line: #302E2A;
+    --brass: #D2A45F;
+    --brass-soft: #9E7945;
+    --switch-bg: rgba(24, 23, 21, 0.88);
+    --switch-shadow: rgba(0, 0, 0, 0.42);
+    --featured-bg: rgba(210, 164, 95, 0.055);
+    --brass-ring: rgba(210, 164, 95, 0.20);
+    --note-bg: rgba(210, 164, 95, 0.06);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-body);
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  a { color: var(--brass); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
+
+  .wrap { max-width: 640px; margin: 0 auto; padding: 0 24px; }
+
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-top: 28px;
+  }
+
+  .back-link {
+    font-size: 0.88rem;
+    color: var(--ink-soft);
+    text-decoration: none;
+  }
+  .back-link:hover { color: var(--brass); }
+
+  .controls { display: flex; align-items: center; gap: 10px; }
+
+  .theme-switch {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--switch-bg);
+    box-shadow: 0 8px 24px var(--switch-shadow);
+  }
+  .theme-switch button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink-soft);
+    cursor: pointer;
+    padding: 0;
+  }
+  .theme-switch button svg { width: 15px; height: 15px; }
+  .theme-switch button[aria-pressed="true"] { background: var(--brass); color: var(--paper); }
+
+  .lang-toggle {
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--switch-bg);
+    box-shadow: 0 8px 24px var(--switch-shadow);
+    color: var(--ink-soft);
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.78rem;
+    font-weight: 500;
+    line-height: 1;
+    min-width: 44px;
+    padding: 9px 13px;
+  }
+  .lang-toggle:hover { color: var(--brass); }
+
+  article.doc { padding: 44px 0 56px; }
+  .eyebrow {
+    font-size: 0.78rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--brass);
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: clamp(1.9rem, 5vw, 2.5rem);
+    line-height: 1.2;
+    margin: 0 0 10px;
+  }
+  .updated { font-size: 0.88rem; color: var(--ink-soft); margin: 0 0 24px; }
+  .note {
+    padding: 14px 16px;
+    border-left: 3px solid var(--brass);
+    background: var(--note-bg);
+    border-radius: 4px;
+    font-size: 0.92rem;
+    color: var(--ink);
+    margin: 18px 0 26px;
+  }
+
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 22px 0 24px;
+  }
+  .pricing-card {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    background: transparent;
+  }
+  .pricing-card.primary {
+    border-color: var(--brass-soft);
+    background: var(--featured-bg);
+    box-shadow: 0 0 0 1px var(--brass-ring);
+  }
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .card-name {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: 1.12rem;
+    line-height: 1.3;
+    margin: 0;
+    color: var(--ink);
+  }
+  .badge {
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    padding: 3px 9px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    color: var(--ink-soft);
+    white-space: nowrap;
+  }
+  .pricing-card.primary .badge {
+    border-color: var(--brass-soft);
+    color: var(--brass);
+  }
+  .pricing-amount {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 500;
+    color: var(--ink);
+    margin: 12px 0 2px;
+    line-height: 1.1;
+  }
+  .pricing-unit {
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+    font-family: var(--font-body);
+    margin-left: 4px;
+  }
+  .pricing-sub {
+    font-size: 0.8rem;
+    color: var(--ink-soft);
+    margin: 0 0 10px;
+  }
+  .pricing-list {
+    margin: 8px 0 0;
+    padding-left: 18px;
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+    flex: 1;
+  }
+  .pricing-list li { margin: 5px 0; }
+  .card-actions {
+    margin-top: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 14px;
+  }
+  .btn-primary {
+    display: inline-block;
+    background: var(--brass);
+    color: var(--paper);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 0.86rem;
+    font-weight: 500;
+    text-decoration: none;
+  }
+  .btn-primary:hover { opacity: 0.92; }
+  .sublink { font-size: 0.84rem; color: var(--brass); }
+
+  h2 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: 1.28rem;
+    margin: 30px 0 10px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+  }
+  p { margin: 0 0 14px; font-size: 0.95rem; }
+  ul { margin: 8px 0 16px; padding-left: 20px; font-size: 0.94rem; }
+  li { margin: 6px 0; }
+
+  html[lang="en"] [data-lang-block="zh"] { display: none; }
+  html[lang="zh-CN"] [data-lang-block="en"] { display: none; }
+
+  footer {
+    padding: 36px 0 64px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+    color: var(--ink-soft);
+    font-size: 0.86rem;
+  }
+  footer .links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+  footer .links a { color: var(--ink-soft); }
+  footer .links a:hover { color: var(--brass); }
+
+  @media (max-width: 560px) {
+    .pricing-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top-bar">
+    <a class="back-link" href="/" data-back>← wisehai.com</a>
+    <div class="controls">
+      <div class="theme-switch" role="group" aria-label="Theme">
+        <button type="button" data-theme-choice="auto" aria-pressed="true" title="System" aria-label="Follow system theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"></rect><path d="M8 21h8M12 18v3"></path></svg>
+        </button>
+        <button type="button" data-theme-choice="light" aria-pressed="false" title="Light" aria-label="Light mode">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+        </button>
+        <button type="button" data-theme-choice="dark" aria-pressed="false" title="Dark" aria-label="Dark mode">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+      </div>
+      <button type="button" id="lang-toggle" class="lang-toggle" aria-label="切换到中文">中文</button>
+    </div>
+  </div>
+
+  <article class="doc" data-lang-block="en">
+    <div class="eyebrow">WiseHai · Licensing</div>
+    <h1>Pricing &amp; Licensing</h1>
+    <p class="updated">Last updated: January 2, 2027</p>
+
+    <div class="note">
+      Actual prices are always governed by the real-time amount displayed <strong>in each app’s settings</strong> and on the <strong>Creem / Apple App Store checkout page</strong>. This page lists the current reference pricing for transparency.
+    </div>
+
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div class="card-top">
+          <h2 class="card-name" style="border:0;margin:0;padding:0;">WisePan Free</h2>
+          <span class="badge">Free</span>
+        </div>
+        <div class="pricing-amount">$0</div>
+        <p class="pricing-sub">Try before unlocking</p>
+        <ul class="pricing-list">
+          <li>Handpan pad playback &amp; metronome</li>
+          <li>Built-in starter songs</li>
+          <li>15-second cloud catalog previews</li>
+        </ul>
+      </div>
+
+      <div class="pricing-card primary">
+        <div class="card-top">
+          <h2 class="card-name" style="border:0;margin:0;padding:0;">WisePan Pro (Android)</h2>
+          <span class="badge">One-time</span>
+        </div>
+        <div class="pricing-amount">$9.99<span class="pricing-unit">USD</span></div>
+        <p class="pricing-sub">Reference price · Final price shown at checkout / in-app</p>
+        <ul class="pricing-list">
+          <li>Full song library &amp; cloud song sync</li>
+          <li>Microphone real-time score-following</li>
+          <li>Up to 2 Android devices · offline verification</li>
+        </ul>
+        <div class="card-actions">
+          <a class="btn-primary" href="https://apps.wisehai.com/?lang=en#app-com.handpan.player" target="_blank" rel="noopener nofollow">Download Android →</a>
+          <a class="sublink" href="/refund.html">14-day refund policy →</a>
+        </div>
+      </div>
+    </div>
+
+    <h2>Billing &amp; Platform Notes</h2>
+    <ul>
+      <li><strong>Android direct licenses</strong> are one-time lifetime purchases (no auto-renewal), processed securely by our Merchant of Record, <strong>Creem</strong>, which handles checkout, taxes/VAT, and automatic activation code delivery.</li>
+      <li><strong>iOS, iPadOS, and macOS versions</strong> of WiseHai apps are distributed and billed separately on the <a href="https://apps.apple.com/us/app/id6787988917" target="_blank" rel="noopener">Apple App Store</a>.</li>
+      <li><strong>Other apps</strong> on Android AppBox display their current pricing or access status inside each app.</li>
+      <li>Questions about licensing, device resets, or receipts can be sent to <a href="mailto:support@wisehai.com">support@wisehai.com</a>.</li>
+    </ul>
+  </article>
+
+  <article class="doc" data-lang-block="zh">
+    <div class="eyebrow">WiseHai · 定价与授权</div>
+    <h1>定价与授权说明</h1>
+    <p class="updated">最后更新：2027 年 1 月 2 日</p>
+
+    <div class="note">
+      所有应用的<strong>实际售价均以应用内设置及 Creem / Apple App Store 结算页实时标价为准</strong>；本页仅列示当前基准定价以便查阅。
+    </div>
+
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div class="card-top">
+          <h2 class="card-name" style="border:0;margin:0;padding:0;">悟碟免费版</h2>
+          <span class="badge">免费</span>
+        </div>
+        <div class="pricing-amount">$0</div>
+        <p class="pricing-sub">免费体验基础功能</p>
+        <ul class="pricing-list">
+          <li>基础手碟敲击与节拍器</li>
+          <li>内置免费曲目练习</li>
+          <li>云端曲库前 15 秒试听</li>
+        </ul>
+      </div>
+
+      <div class="pricing-card primary">
+        <div class="card-top">
+          <h2 class="card-name" style="border:0;margin:0;padding:0;">悟碟 Pro（安卓）</h2>
+          <span class="badge">一次买断</span>
+        </div>
+        <div class="pricing-amount">$9.99<span class="pricing-unit">USD</span></div>
+        <p class="pricing-sub">基准价 · 以应用内与结算页为准</p>
+        <ul class="pricing-list">
+          <li>解锁完整曲库与云端曲谱同步</li>
+          <li>解锁麦克风实时跟弹</li>
+          <li>最多绑定 2 台安卓设备，支持离线验证</li>
+        </ul>
+        <div class="card-actions">
+          <a class="btn-primary" href="https://apps.wisehai.com/?lang=zh#app-com.handpan.player" target="_blank" rel="noopener nofollow">下载安卓版 →</a>
+          <a class="sublink" href="/refund.html">14 天退款政策 →</a>
+        </div>
+      </div>
+    </div>
+
+    <h2>结算与平台说明</h2>
+    <ul>
+      <li><strong>Android 直售授权</strong>为一次性买断（无自动续费），由第三方 Merchant of Record（<strong>Creem</strong>）安全处理支付、适用税费并自动签发激活码。</li>
+      <li><strong>iOS / iPadOS / macOS 版本</strong>通过 <a href="https://apps.apple.com/cn/app/id6787988917" target="_blank" rel="noopener">Apple App Store</a> 独立分发与计费。</li>
+      <li>其他安卓应用的定价与解锁说明均在各自应用内展示。</li>
+      <li>如对授权、换机解绑或账单有任何疑问，请联系 <a href="mailto:support@wisehai.com">support@wisehai.com</a>。</li>
+    </ul>
+  </article>
+
+  <footer>
+    <div>www.wisehai.com</div>
+    <div class="links">
+      <a href="/pricing.html" data-foot="pricing">Pricing</a>
+      <a href="/terms.html" data-foot="terms">Terms</a>
+      <a href="/refund.html" data-foot="refund">Refund Policy</a>
+      <a href="/privacy.html" data-foot="privacy">Privacy</a>
+      <a href="mailto:support@wisehai.com">support@wisehai.com</a>
+      <a href="https://github.com/wisehai" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </footer>
+</div>
+
+<script>
+  const LABELS = {
+    en: { title: "Pricing & Licensing · wisehai", toggle: "中文", toggleAria: "切换到中文", back: "← wisehai.com", pricing: "Pricing", terms: "Terms", refund: "Refund Policy", privacy: "Privacy" },
+    zh: { title: "定价与授权 · wisehai", toggle: "EN", toggleAria: "Switch to English", back: "← 返回主页", pricing: "定价", terms: "服务条款", refund: "退款政策", privacy: "隐私政策" }
+  };
+
+  function detectLang() {
+    try {
+      const saved = localStorage.getItem("wisehai-language");
+      if (saved === "zh" || saved === "en") return saved;
+    } catch {}
+    return (navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en";
+  }
+
+  function applyLang(lang) {
+    const t = LABELS[lang] || LABELS.en;
+    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+    document.title = t.title;
+    const toggle = document.getElementById("lang-toggle");
+    if (toggle) {
+      toggle.textContent = t.toggle;
+      toggle.setAttribute("aria-label", t.toggleAria);
+    }
+    const back = document.querySelector("[data-back]");
+    if (back) back.textContent = t.back;
+    document.querySelectorAll("[data-foot]").forEach((el) => {
+      const k = el.dataset.foot;
+      if (t[k]) el.textContent = t[k];
+    });
+    try { localStorage.setItem("wisehai-language", lang); } catch {}
+  }
+
+  document.getElementById("lang-toggle").addEventListener("click", () => {
+    const current = document.documentElement.lang === "zh-CN" ? "zh" : "en";
+    applyLang(current === "zh" ? "en" : "zh");
+  });
+  applyLang(detectLang());
+
+  const THEME_KEY = "wisehai-theme";
+  const themeButtons = document.querySelectorAll("[data-theme-choice]");
+  function getSavedTheme() { try { return localStorage.getItem(THEME_KEY); } catch { return null; } }
+  function applyTheme(theme) {
+    if (theme === "light" || theme === "dark") document.documentElement.setAttribute("data-theme", theme);
+    else document.documentElement.removeAttribute("data-theme");
+    themeButtons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.themeChoice === theme)));
+    try { localStorage.setItem(THEME_KEY, theme); } catch {}
+  }
+  themeButtons.forEach((b) => b.addEventListener("click", () => applyTheme(b.dataset.themeChoice)));
+  applyTheme(getSavedTheme() || "auto");
+</script>
+</body>
+</html>
